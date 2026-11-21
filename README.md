@@ -111,7 +111,7 @@ Copy code
 
 ---
 
-If you want, I can also make a **GitHub-ready version with badges, colors, and a better layout** so it looks professional and eye-catching.  
+If you want,I can also make a **GitHub-ready version with badges, colors, and a better layout** so it looks professional and eye-catching.  
 
 Do you want me to do that?
 ```
