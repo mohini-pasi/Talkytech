@@ -102,7 +102,7 @@ Response is sent back to the frontend and displayed in real-time
 ## 📌 Notes
 This project is a rule-based chatbot; no machine learning or NLP is used yet
 
-Code is modular, making it easy to add new responses or upgrade to AI-based
+Code is modular,making it easy to add new responses or upgrade to AI-based
 
 ##  Made with ❤️ by Mohini Pasi
 
